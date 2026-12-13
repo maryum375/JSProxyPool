@@ -17,7 +17,7 @@
     },
     "homepage": "https://github.com/maryum375/JSProxyPool",
     "dependencies": {
-        "mongodb": "^2.0.42",
-        "monk": "^6.0.5"
+        "mongodb": "^3.2.3",
+        "monk": "^7.3.4"
     }
 }
